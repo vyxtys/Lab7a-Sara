@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "878527218563",
+    "project_id": "lab-7-sara",
+    "storage_bucket": "lab-7-sara.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:878527218563:android:47e1d0e2cd62a605aeacb6",
+        "android_client_info": {
+          "package_name": "com.example.lab7_sara"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCTA9mmd6GDEPBbp5oYXYqQ_XXfgmKnnUQ"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
